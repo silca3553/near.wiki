@@ -3,9 +3,11 @@
 컨트랙트 VM을 작성하기 위해서는 모든 콜로니 체인 개발자들은 **다음과 같은 사항 모두에 대해** 수준 높은 이해를 가지고 있어야합니다.
 
 ## 트랜잭션이 실패할 때 어떻게 해야하는가?
-- Panic? Panic시 메세지는? stack unwind는 전부 실행하고 가스가 청구되는가? stack unwind도 생략하고 싶다면?
-- `Result` 등으로 표현할 수 있는 부분도 있는가?
-- 에러가 발생하면 무조건 state를 revert하는가? 일부만 반영하고 에러를 발생시킬 수 있는가?
+1. Panic? Panic시 메세지는? stack unwind는 전부 실행하고 가스가 청구되는가? stack unwind도 생략하고 싶다면?
+- panic message는 panic!("~")로 표현 가능, panic시 기본적으로 데이터 정리, 제거를 위한 stack unwind가 실행되지만 Cargo.toml [profile] 섹션에 panic = 'abort' 를 추가하면 데이터 제거 없이 프로그램이 종료된다.
+
+2. `Result` 등으로 표현할 수 있는 부분도 있는가?
+3. 에러가 발생하면 무조건 state를 revert하는가? 일부만 반영하고 에러를 발생시킬 수 있는가?
 
 ## 트랜잭션 로그
 - 일단 Ethereum의 'transaction receipt'가 어떤건지 알아봅시다
