@@ -1,7 +1,7 @@
 #Token 모델 (FT, NFT) (ex. ERC20 link token specification)
 - to do list
-- [ ] wiki 페이지 만들기
-- [ ] 개념 정의
+- [x] wiki 페이지 만들기
+- [x] 개념 정의
 - [ ] Speicifation
 - [ ] 이해를 돕기 위한 예시
 - [ ] 해당 주제와 관련된 보안 내용들
