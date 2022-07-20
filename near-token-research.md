@@ -2,8 +2,8 @@
 - to do list
 - [x] wiki 페이지 만들기
 - [x] 개념 정의
-- [ ] Speicifation
-- [ ] 이해를 돕기 위한 예시
+- [x] Speicifation
+- [ ] 이해를 돕기 위한 코드 예시
 - [ ] 해당 주제와 관련된 보안 내용들
 
 ## Token model 개념
